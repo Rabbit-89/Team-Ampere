@@ -4,14 +4,14 @@
 
 ## Körschema
 
-| Minut | Vad                                               | Vem     | Vad som ska synas                     |
-| ----- | ------------------------------------------------- | ------- | ------------------------------------- |
-| 0–1   | Vad vi tog över – och vad det kostade beställaren | LEO     | -                                     |
-| 1–4   | Live demo: Inloggning och säkerhet                | RABBIYA | logga in sidan                        |
-| 4–7   | Live demo: Tillgänglighet                         | JIA     | Flyttanmäla sidan, Mina uppgift sidan |
-| 7–8   | Vad vi inte gjorde                                | LEO     | docs/known-issues.md                  |
-| 8–9   | Sammanfattning: vad portalen klarar i dag         | LEO     | -                                     |
-| 10–15 | Frågor                                            | alla    | –                                     |
+| Minut | Vad                                                           | Vem     | Vad som ska synas                            |
+| ----- | ------------------------------------------------------------- | ------- | -------------------------------------------- |
+| 0–1   | Vad vi tog över – och vad det kostade beställaren - Prestanda | LEO     | Startsidan, Powerpoint med prestanda-siffror |
+| 1–4   | Live demo: Inloggning och säkerhet                            | RABBIYA | logga in sidan                               |
+| 4–7   | Live demo: Tillgänglighet                                     | JIA     | Flyttanmäla sidan, Mina uppgift sidan        |
+| 7–8   | Vad vi inte gjorde                                            | LEO     | docs/known-issues.md                         |
+| 8–9   | Sammanfattning: vad portalen klarar i dag                     | LEO     | Powerpoint med kort sammanfattning           |
+| 10–15 | Frågor                                                        | alla    | –                                            |
 
 ## Förberedelser
 
