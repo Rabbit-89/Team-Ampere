@@ -58,7 +58,7 @@ Playwright startar själv mock-API:t och utvecklingsservern när testerna körs.
 
 - Inloggningssidan visas och du kan logga in, och dashboarden visas efteråt.
 - `npm run test:run` ska vara grön.
-- Inloggning lokalt: <FYLL I – vilka uppgifter fungerar mot mock-API:t? Testa på en färsk klon>.
+- Inloggning lokalt: Mock-API:t accepterar inloggning utan användarnamn eller lösenord. Använd valfria uppgifter i inloggningsformuläret.
 
 ## Hemligheter: var bor de och hur får jag dem?
 
